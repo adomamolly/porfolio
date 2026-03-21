@@ -23,8 +23,8 @@ export const FunSection = () => {
           <h3 className="text-xl font-mono text-blue-400 flex items-center gap-2">
             <Trophy className="w-5 h-5" /> THE SOCCER PITCH
           </h3>
-          
-          <motion.div 
+
+          <motion.div
             whileHover={{ scale: 1.02 }}
             className="relative w-full max-w-sm mx-auto aspect-[3/4] bg-gradient-to-br from-zinc-800 to-zinc-950 rounded-[2rem] p-1 border border-zinc-700 overflow-hidden shadow-2xl"
           >
@@ -33,7 +33,7 @@ export const FunSection = () => {
               <div className="w-32 h-32 rounded-full bg-blue-500/10 border-2 border-blue-500/30 flex items-center justify-center mb-6">
                 <Users className="w-16 h-16 text-blue-400" />
               </div>
-              
+
               <div className="text-center mb-8">
                 <h4 className="text-2xl font-bold tracking-tighter">ADWOA AMOO</h4>
                 <p className="text-blue-400 font-mono text-sm">DEFENSIVE MIDFIELDER / OUTBACK</p>
@@ -41,19 +41,19 @@ export const FunSection = () => {
 
               <div className="grid grid-cols-2 gap-x-12 gap-y-6 w-full">
                 <div className="flex flex-col items-center">
-                  <span className="text-3xl font-bold">92</span>
-                  <span className="text-[10px] text-zinc-500 uppercase tracking-widest">Teamwork</span>
-                </div>
-                <div className="flex flex-col items-center">
-                  <span className="text-3xl font-bold">88</span>
-                  <span className="text-[10px] text-zinc-500 uppercase tracking-widest">Stamina</span>
-                </div>
-                <div className="flex flex-col items-center">
-                  <span className="text-3xl font-bold">95</span>
-                  <span className="text-[10px] text-zinc-500 uppercase tracking-widest">Strategy</span>
+                  <span className="text-3xl font-bold">93</span>
+                  <span className="text-[10px] text-zinc-500 uppercase tracking-widest">Strength</span>
                 </div>
                 <div className="flex flex-col items-center">
                   <span className="text-3xl font-bold">90</span>
+                  <span className="text-[10px] text-zinc-500 uppercase tracking-widest">Defending</span>
+                </div>
+                <div className="flex flex-col items-center">
+                  <span className="text-3xl font-bold">86</span>
+                  <span className="text-[10px] text-zinc-500 uppercase tracking-widest">Passing</span>
+                </div>
+                <div className="flex flex-col items-center">
+                  <span className="text-3xl font-bold">91</span>
                   <span className="text-[10px] text-zinc-500 uppercase tracking-widest">Vision</span>
                 </div>
               </div>
@@ -73,8 +73,8 @@ export const FunSection = () => {
                     </motion.div>
                   )}
                 </AnimatePresence>
-                
-                <button 
+
+                <button
                   onClick={handleShoot}
                   className="mb-4 px-6 py-2 rounded-full bg-blue-500 text-white font-bold text-xs hover:scale-110 transition-transform active:scale-95"
                 >
@@ -93,7 +93,7 @@ export const FunSection = () => {
             <h3 className="text-xl font-mono text-blue-400 flex items-center gap-2">
               <Music className="w-5 h-5" /> THE MUSIC ROOM
             </h3>
-            
+
             <div className="grid grid-cols-2 gap-4">
               <div className="glass p-6 rounded-2xl flex flex-col items-center gap-4">
                 <Piano className="w-8 h-8 text-zinc-400" />
@@ -112,12 +112,12 @@ export const FunSection = () => {
 
           <div className="flex justify-center w-full">
             <div className="glass rounded-2xl overflow-hidden w-full max-w-[660px]">
-              <iframe 
-                allow="autoplay *; encrypted-media *;" 
-                frameBorder="0" 
-                height="450" 
-                style={{ width: '100%', overflow: 'hidden', background: 'transparent' }} 
-                sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" 
+              <iframe
+                allow="autoplay *; encrypted-media *;"
+                frameBorder="0"
+                height="450"
+                style={{ width: '100%', overflow: 'hidden', background: 'transparent' }}
+                sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
                 src="https://embed.music.apple.com/us/playlist/kehl/pl.u-LdbqebdC2y9WK39"
               />
             </div>

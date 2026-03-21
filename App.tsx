@@ -1,11 +1,11 @@
-import { MonteCarloBackground } from './components/MonteCarloBackground';
-import { Hero } from './components/Hero';
-import { ProjectGallery } from './components/ProjectGallery';
-import { ExperienceTimeline } from './components/ExperienceTimeline';
-import { FunSection } from './components/FunSection';
-import { SkillsBento } from './components/SkillsBento';
-import { SoccerBall } from './components/SoccerBall';
-import { motion, useScroll, useSpring } from 'motion/react';
+import { MonteCarloBackground } from './src/components/MonteCarloBackground';
+import { Hero } from './Hero';
+import { ProjectGallery } from './ProjectGallery';
+import { ExperienceTimeline } from './src/components/ExperienceTimeline';
+import { FunSection } from './src/components/FunSection';
+import { SkillsBento } from './src/components/SkillsBento';
+import { SoccerBall } from './SoccerBall';
+import { motion, useScroll, useSpring } from 'framer-motion';
 
 export default function App() {
   const { scrollYProgress } = useScroll();
@@ -29,7 +29,6 @@ export default function App() {
         className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-600 to-blue-400 origin-left z-50"
         style={{ scaleX }}
       />
-
       {/* Interactive Background */}
       <MonteCarloBackground />
       <SoccerBall />
@@ -37,7 +36,7 @@ export default function App() {
       {/* Main Content */}
       <main className="relative z-10">
         <Hero />
-        
+
         <div className="space-y-8 pb-20">
           <ProjectGallery />
           <ExperienceTimeline />
@@ -53,22 +52,22 @@ export default function App() {
             © 2026 ADWOA ADOMA AMOO. BUILT WITH REACT & MATH.
           </div>
           <div className="flex gap-12">
-            <a 
-              href="/resume.pdf" 
-              target="_blank" 
+            <a
+              href="/resume.pdf"
+              target="_blank"
               rel="noopener noreferrer"
               className="text-zinc-500 hover:text-blue-400 transition-all duration-300 font-mono text-[10px] uppercase tracking-[0.2em]"
             >
               Resume
             </a>
-            <a 
-              href="https://github.com/adomamolly" 
+            <a
+              href="https://github.com/adomamolly"
               className="text-zinc-500 hover:text-blue-400 transition-all duration-300 font-mono text-[10px] uppercase tracking-[0.2em]"
             >
               Github
             </a>
-            <a 
-              href="https://www.linkedin.com/in/adwoaadomaamoo/" 
+            <a
+              href="https://www.linkedin.com/in/adwoaadomaamoo/"
               className="text-zinc-500 hover:text-blue-400 transition-all duration-300 font-mono text-[10px] uppercase tracking-[0.2em]"
             >
               LinkedIn
