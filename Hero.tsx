@@ -52,32 +52,22 @@ export const Hero = () => {
           </p>
         </div>
         <p className="mt-6 text-zinc-400 max-w-2xl mx-auto text-lg leading-relaxed font-light">
-          Bridging technical rigor in mathematics with creative software engineering. 
+          Bridging technical rigor in mathematics with creative software engineering.
           Currently studying <span className="text-zinc-200">Applied Mathematics</span> and <span className="text-zinc-200">Computer Science</span> at Wake Forest University.
         </p>
         <div className="mt-10 flex flex-col sm:flex-row gap-6 justify-center items-center">
-          <a 
-            href="/resume.pdf" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="group relative px-10 py-4 rounded-full bg-blue-600 text-white font-semibold overflow-hidden transition-all hover:scale-105 active:scale-95 flex items-center gap-2"
-          >
-            <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
-            <FileText className="w-5 h-5 relative" />
-            <span className="relative">View Resume</span>
-          </a>
           <div className="flex gap-6">
-            <a 
-              href="https://github.com/adomamolly" 
-              target="_blank" 
+            <a
+              href="https://github.com/adomamolly"
+              target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 rounded-full border border-white/10 glass hover:bg-white/5 transition-all duration-300 hover:scale-105 active:scale-95"
             >
               GitHub
             </a>
-            <a 
-              href="https://www.linkedin.com/in/adwoaadomaamoo/" 
-              target="_blank" 
+            <a
+              href="https://www.linkedin.com/in/adwoaadomaamoo/"
+              target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 rounded-full border border-white/10 glass hover:bg-white/5 transition-all duration-300 hover:scale-105 active:scale-95"
             >
@@ -86,7 +76,7 @@ export const Hero = () => {
           </div>
         </div>
       </motion.div>
-      
+
       <div className="absolute bottom-4 left-1/2 -translate-x-1/2 text-zinc-500 flex flex-col items-center gap-2 animate-bounce">
         <span className="text-xs uppercase tracking-widest font-mono">Click anywhere to drop particles</span>
         <div className="w-px h-12 bg-zinc-800" />
