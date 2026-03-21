@@ -1,20 +1,50 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
 
-# Run and deploy your AI Studio app
+# Portfolio
 
-This contains everything you need to run your app locally.
+## Overview
+Welcome to my portfolio. This project showcases my work and projects.
 
-View your app in AI Studio: https://ai.studio/apps/47f62a5c-61ee-4c7d-a75e-f77e4ef49165
+## Tools & Technologies
 
-## Run Locally
+### Languages
+- JavaScript/TypeScript
+- HTML5
+- CSS3
+- Python
 
-**Prerequisites:**  Node.js
+### Frameworks & Libraries
+- React
+- Node.js
+- Express
+- Next.js
 
+### Tools
+- Git
+- VS Code
+- npm
+- Webpack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Version Control
+- GitHub
+
+## Dependencies
+Install dependencies with:
+```bash
+npm install
+```
+
+Key dependencies include:
+- react
+- react-dom
+- axios
+- tailwindcss
+
+## Getting Started
+
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Run the development server: `npm start`
+4. Open [http://localhost:3000](http://localhost:3000)
+
+## License
+MIT
