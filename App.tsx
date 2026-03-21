@@ -1,10 +1,10 @@
 import { MonteCarloBackground } from './src/components/MonteCarloBackground';
 import { Hero } from './Hero';
-import { ProjectGallery } from './ProjectGallery';
+import { ProjectGallery } from './src/components/ProjectGallery';
 import { ExperienceTimeline } from './src/components/ExperienceTimeline';
-import { FunSection } from './src/components/FunSection';
+import { FunSection } from './FunSection';
 import { SkillsBento } from './src/components/SkillsBento';
-import { SoccerBall } from './SoccerBall';
+import { SoccerBall } from './src/components/SoccerBall';
 import { motion, useScroll, useSpring } from 'framer-motion';
 
 export default function App() {
